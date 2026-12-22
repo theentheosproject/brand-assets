@@ -9,9 +9,9 @@ The **Vector Equilibrium** is the symbol of The Entheos Project: gold lines, twe
 site says of it, "An organization that connects to the work would carry it under the standard."
 ([his page](https://theentheosproject.com/questions), read 2026-12-22.) So it is never decoration here.
 
-- **Only with his yes.** Until then no public page of this home shows it.
+- **On his word.** One word from him changes how it is shown, or takes it down everywhere.
 - **Whole, in its own colours.** Never cropped at rest, recoloured, redrawn, or joined to another mark.
-- **Never alone.** The page that shows it also says that a friend set this home up and that nothing here speaks for him.
+- **Never alone.** The page that shows it also says that a friend, Christopher, set this home up and that nothing here speaks for him.
 - **Out on one word.** If he says no, it leaves every page.
 
 ## Please don't

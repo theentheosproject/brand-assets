@@ -16,7 +16,7 @@
 
 </div>
 
-**Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>.
+**Set up by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
@@ -31,7 +31,7 @@
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | how this home treats his mark |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what is his, and what the licences leave out |
-| [`logo/`](logo/) | his mark, as his own site serves it. Here with his yes |
+| [`logo/`](logo/) | his mark, as his own site serves it. One word from him changes or removes it |
 | `photos/`, `art/` | nothing |
 | `banner/`, `assets/` | banners and icons the lab drew. None is a logo |
 
