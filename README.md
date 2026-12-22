@@ -7,7 +7,7 @@
 
 *A shelf for his mark, with where it came from. All rights are his.*
 
-![Holds](https://img.shields.io/badge/Holds-shelves,_kept_ready-0f6b96?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-his_mark-0f6b96?style=flat-square)
 ![Status](https://img.shields.io/badge/Rights-his,_all_of_them-0b2a3a?style=flat-square)
 ![Changed](https://img.shields.io/badge/Changed-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-The_Entheos_Project-64748b?style=flat-square)
@@ -31,7 +31,7 @@
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | how this home treats his mark |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what is his, and what the licences leave out |
-| `logo/` | his mark, only after he has said yes |
+| [`logo/`](logo/) | his mark, as his own site serves it. Here with his yes |
 | `photos/`, `art/` | nothing |
 | `banner/`, `assets/` | banners and icons the lab drew. None is a logo |
 

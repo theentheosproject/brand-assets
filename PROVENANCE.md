@@ -19,9 +19,20 @@
 
 | Folder | Holds |
 |---|---|
-| `logo/` | nothing yet |
+| `logo/` | his mark, four files, listed below |
 | `photos/` | nothing |
 | `art/` | nothing |
+
+## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> His mark
+
+**All rights are his** ("© 2026 David Wade Pope", the foot of <https://theentheosproject.com/>). Outside every license here.
+
+| File | What it is | Where it came from | Read | sha256, first 16 |
+|---|---|---|---|---|
+| `logo/the-entheos-project-favicon.svg` | his tab icon: the mark on navy, rounded corners | written inside the page <https://theentheosproject.com/> | 2026-12-22 | `10a76551c260f35a` |
+| `logo/the-entheos-project-still-mark.svg` | the still mark, thinner lines, no ground | drawn in the same page; two wrapper attributes changed so it opens on its own, the drawing untouched | 2026-12-22 | `168646453c96ebbd` |
+| `logo/the-entheos-project-apple-touch-icon-180.png` | his home-screen icon, 180 px | <https://theentheosproject.com/img/apple-touch-icon.png> | 2026-12-22 | `cb76ca693f31bac7` |
+| `logo/the-entheos-project-mark-1024.png` | his tab icon drawn at 1024 px, square, for the organisation's picture | made from the first file here, unaltered | 2026-12-22 | |
 
 ## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> When a file arrives
 
