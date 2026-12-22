@@ -5,52 +5,40 @@
 
 # theentheosproject: brand-assets
 
-*Three empty shelves, kept for a logo, photographs and artwork that are The Entheos Project's to bring, or not.*
+*A shelf for his mark, with where it came from. All rights are his.*
 
-![Holds](https://img.shields.io/badge/Holds-nothing_yet-0f6b96?style=flat-square)
-![Status](https://img.shields.io/badge/Status-kept_ready-0b2a3a?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-0c4f70?style=flat-square)
+![Holds](https://img.shields.io/badge/Holds-shelves,_kept_ready-0f6b96?style=flat-square)
+![Status](https://img.shields.io/badge/Rights-his,_all_of_them-0b2a3a?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-The_Entheos_Project-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** theentheosproject › `brand-assets` · public · `main` is the working branch
 
 </div>
 
-> **A draft, and not legal advice.** The wording here follows a shape other homes in the lab's care use. No lawyer
-> has reviewed it, and it says nothing on The Entheos Project's behalf.
+**Set up by a friend ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here speaks for The Entheos Project. His own site is <https://theentheosproject.com/>.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** A place being kept. It holds no logo, no photograph and no artwork of The Entheos Project's. The shelves are empty on purpose.
-2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** The Entheos Project. It asks for nothing.
-3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Nothing. The first step is a conversation, and it has not happened yet.
+1. <img src="assets/icons/sprout.svg" width="16" height="16" alt=""> **What this is.** Shelves for the art of The Entheos Project, used here only as its own site shows it. [`PROVENANCE.md`](PROVENANCE.md) says what is on them today.
+2. <img src="assets/icons/users-round.svg" width="16" height="16" alt=""> **Who it is for.** Anyone who wants to know where a picture on these pages came from.
+3. <img src="assets/icons/footprints.svg" width="16" height="16" alt=""> **Do this first.** Want to use his mark? Ask him, on [his own site](https://theentheosproject.com/about). Nobody here can say yes for him.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What's here
 
-```
-brand-assets/
-├── README.md              ← you are here
-├── BRAND-GUIDELINES.md    ← there are no marks yet, so there is no guidance yet
-├── TRADEMARKS.md          ← no mark is claimed
-├── LICENSE                ← what the licences cover, and what stays outside them
-├── PROVENANCE.md          ← each file, where it came from and when
-├── PUBLIC-LANE-MEDIA.txt  ← the folders a person approved for pictures: none yet
-├── logo/                  ← empty
-├── photos/                ← empty
-├── art/                   ← empty
-├── banner/                ← one banner the lab drew, a placeholder
-└── assets/                ← this page's own banner and icons
-```
-
-The only pictures here are two banners the lab's script drew and the icons on these pages. None of them is The Entheos Project's, and none is a logo.
-
-## <img src="assets/icons/heart.svg" width="24" height="24" alt=""> What arrives will be The Entheos Project's
-
-Anything The Entheos Project ever places here is The Entheos Project's alone. It sits outside this repository's licences, and nobody may reuse it without The Entheos Project's word ([`LICENSE`](LICENSE)). When a file arrives, [`PROVENANCE.md`](PROVENANCE.md) lists it with where it came from and when. A helper never decides what is shown in public: a person does, in [`PUBLIC-LANE-MEDIA.txt`](PUBLIC-LANE-MEDIA.txt).
+| Where | What it holds |
+|---|---|
+| [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
+| [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | how this home treats his mark |
+| [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what is his, and what the licences leave out |
+| `logo/` | his mark, only after he has said yes |
+| `photos/`, `art/` | nothing |
+| `banner/`, `assets/` | banners and icons the lab drew. None is a logo |
 
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> The colour on these pages
 
-These pages wear a harbor the lab chose, so the home has a colour while it waits: `0f6b96`, `0b2a3a`, `0c4f70`, `e8f4fa`. It is not a brand colour and it decides nothing. It can change in an afternoon.
+These pages wear harbor, which the lab chose: `0f6b96`, `0b2a3a`, `0c4f70`, `e8f4fa`. It is not his brand colour. His own
+site is navy and gold, and gold appears here only inside his mark.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> Who keeps it
 

@@ -1,25 +1,21 @@
-# <img src="assets/icons/book-open.svg" width="28" height="28" alt=""> theentheosproject Brand Guidelines
+# <img src="assets/icons/book-open.svg" width="24" height="24" alt=""> How this home treats his mark
 
-*A draft kept ready. Plain-language guidance, not legal advice.*
+*Written by the friend who set this home up. Plain guidance, not legal advice, and not The Entheos Project's own rules: none
+were found on its pages (read 2026-12-22).*
 
-## The marks
+## The mark
 
-There are none here yet. This repository holds no logo, no photograph and no artwork of The Entheos Project's, so there is nothing to guide the use of.
+The **Vector Equilibrium** is the symbol of The Entheos Project: gold lines, twelve points round a centre, no words. His
+site says of it, "An organization that connects to the work would carry it under the standard."
+([his page](https://theentheosproject.com/questions), read 2026-12-22.) So it is never decoration here.
 
-If The Entheos Project ever brings a name, a logo or a picture, this page will say how it may be used, in The Entheos Project's own words.
+- **Only with his yes.** Until then no public page of this home shows it.
+- **Whole, in its own colours.** Never cropped at rest, recoloured, redrawn, or joined to another mark.
+- **Never alone.** The page that shows it also says that a friend set this home up and that nothing here speaks for him.
+- **Out on one word.** If he says no, it leaves every page.
 
-## <img src="assets/icons/circle-check.svg" width="20" height="20" alt=""> What is true today
+## Please don't
 
-- The name **theentheosproject** is the name of this home on GitHub. Use it to say where a page lives, and for nothing more.
-- The banners and the harbor on these pages are the lab's placeholders. They are not a logo and not a brand colour.
-- Nothing here says that The Entheos Project endorses, sponsors or is part of anything.
-
-## <img src="assets/icons/triangle-alert.svg" width="20" height="20" alt=""> Please don't
-
-- Treat a placeholder banner as a logo, or make one in its place.
-- Add a picture, a name or a phrase here for The Entheos Project. What goes on these shelves is The Entheos Project's to bring.
-- Suggest that this home speaks for The Entheos Project. It does not, yet.
-
-## Questions
-
-One message to Christopher W (@drasticstatic), or an [issue](../../issues).
+- Take it from here. Ask him, on [his own site](https://theentheosproject.com/about).
+- Read anything into seeing it here. It is not a connection, an endorsement or a membership.
+- Use the harbor banners as a logo. They are the lab's paint.

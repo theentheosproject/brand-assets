@@ -1,13 +1,13 @@
-# Trademarks and Marks
+# Trademarks
 
-*A draft kept ready. Not legal advice.*
+*Written for this home by the friend who set it up. Not legal advice, and not The Entheos Project's own statement.*
 
-No mark is claimed in these files, and no registration is claimed. This repository holds no logo, no tagline and no artwork of The Entheos Project's.
-
-- The name **theentheosproject** is used here as the name of this home on GitHub.
-- Any name, logo or phrase The Entheos Project brings later is The Entheos Project's. This repository's licences do not cover it and do not license it for reuse ([`LICENSE`](LICENSE)).
-- Please do not suggest that The Entheos Project or theentheosproject endorses, sponsors or is affiliated with your project.
-- The banners here were drawn by the lab's script as placeholders. They are not marks.
-- When there is something to say about a mark, this page will say it in The Entheos Project's words, and [`PROVENANCE.md`](PROVENANCE.md) will list the file.
-
-Questions: one message to Christopher W (@drasticstatic), or an [issue](../../issues).
+- **The Entheos Project, By God's Design, BGD and the Vector Equilibrium mark** are David Wade Pope's, whose own site is
+  <https://theentheosproject.com/>. They are outside every licence here. No registration is claimed or implied.
+- **The mark has a meaning on his site:** "An organization that connects to the work would carry it under the standard."
+  ([his page](https://theentheosproject.com/questions), read 2026-12-22.) Where it appears here, it means only that this home points
+  to his work. It is not a connection, an endorsement or a membership.
+- The harbor colour and the other banners are the lab's paint, not his brand, and every one may be replaced.
+- Product and company names that appear in these pages (GitHub, Linear and the AI helpers that are named) belong to
+  their respective owners, shown only to say what was used.
+- The mark's files, and where each came from: [`PROVENANCE.md`](PROVENANCE.md).
