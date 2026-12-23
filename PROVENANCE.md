@@ -5,7 +5,7 @@
 ![Read](https://img.shields.io/badge/Read_in-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-The_Entheos_Project_and_the_helpers-64748b?style=flat-square)
 
-**Every picture here is listed below,** with where it came from and when. His mark comes in only after he has said yes.
+**Every picture here is listed below,** with where it came from and when. His mark is here on Christopher's decision of Dec 22, 2026, as his own site serves it. It changes or comes down on his word.
 
 ## <img src="assets/icons/list-checks.svg" width="24" height="24" alt=""> What is here today
 
