@@ -19,7 +19,7 @@
 
 | Folder | Holds |
 |---|---|
-| `logo/` | his mark, four files, listed below |
+| `logo/` | his mark, four files, and three small sizes in `clear/`, listed below |
 | `photos/` | nothing |
 | `art/` | nothing |
 
@@ -33,6 +33,7 @@
 | `logo/the-entheos-project-still-mark.svg` | the still mark, thinner lines, no ground | drawn in the same page; two wrapper attributes changed so it opens on its own, the drawing untouched | 2026-12-22 | `168646453c96ebbd` |
 | `logo/the-entheos-project-apple-touch-icon-180.png` | his home-screen icon, 180 px | <https://theentheosproject.com/img/apple-touch-icon.png> | 2026-12-22 | `cb76ca693f31bac7` |
 | `logo/the-entheos-project-mark-1024.png` | his tab icon drawn at 1024 px, square, for the organisation's picture | made from the first file here, unaltered | 2026-12-22 | |
+| `logo/clear/the-entheos-project-mark-clear-1024.png`, `-256.png`, `-64.png` | his tab icon in three sizes, clear outside its rounded corners | made from the first file here by a browser on 2026-12-24; nothing redrawn or recoloured | 2026-12-22 | |
 
 ## <img src="assets/icons/footprints.svg" width="24" height="24" alt=""> When a file arrives
 
