@@ -31,7 +31,7 @@
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | how this home treats his mark |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what is his, and what the licences leave out |
-| [`logo/`](logo/) | his mark, as his own site serves it. One word from him changes or removes it |
+| [`logo/`](logo/) | his mark, as his own site serves it, and three small sizes of it in [`logo/clear/`](logo/clear/). One word from him changes or removes it |
 | `photos/`, `art/` | nothing |
 | `banner/`, `assets/` | banners and icons the lab drew. None is a logo |
 
